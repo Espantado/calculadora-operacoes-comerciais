@@ -1,6 +1,6 @@
 # Lista 3 — Calculadora de Operações Comerciais
 
-Projeto escrito em **linguagem C** (exercício da disciplina AP2-PC).
+Projeto escrito em **linguagem C**.
 
 ## O que o programa faz
 Calculadora com menu de operações básicas entre dois números (soma, subtração,
